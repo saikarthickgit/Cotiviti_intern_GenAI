@@ -1,0 +1,5 @@
+ollama>=0.4
+pydantic>=2.0
+SpeechRecognition>=3.10
+streamlit>=1.36
+pymupdf>=1.24
